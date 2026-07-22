@@ -1,0 +1,85 @@
+{
+	"id": "clockfinder",
+	"title": "Clockfinder",
+	"description": "Pathfinder 2 character options and stuff inspired by Spiral Knights",
+	"version": "0.0.1",
+	"compatibility": {
+		"minimum": "13",
+		"verified": "13"
+	},
+	"flags": {
+		"canUpload": true
+	},
+	"packFolders": [{
+		"name": "Clockfinder",
+		"sorting": "a",
+		"packs": [
+			"clockfinder-ancestries",
+			"clockfinder-feats",
+			"clockfinder-spells",
+			"clockfinder-monsters"
+		]
+	}],
+	"packs": [{
+		"label": "Ancestries",
+		"type": "Item",
+		"name": "clockfinder-ancestries",
+		"path": "./packs/clockfinder-ancestries",
+		"system": "pf2e",
+		"package": "clockfinder",
+		"banner": "systems/pf2e/assets/compendium-banner/red.webp",
+		"ownership": {
+			"PLAYER": "OBSERVER",
+			"ASSISTANT": "OWNER"
+		}
+	},
+	{
+		"label": "Feats",
+		"type": "Item",
+		"name": "clockfinder-feats",
+		"path": "./packs/clockfinder-feats",
+		"system": "pf2e",
+		"package": "clockfinder",
+		"banner": "systems/pf2e/assets/compendium-banner/red.webp",
+		"ownership": {
+			"PLAYER": "OBSERVER",
+			"ASSISTANT": "OWNER"
+		}
+	},
+	{
+		"label": "Spells",
+		"type": "Item",
+		"name": "clockfinder-spells",
+		"path": "./packs/clockfinder-spells",
+		"system": "pf2e",
+		"package": "clockfinder",
+		"banner": "systems/pf2e/assets/compendium-banner/red.webp",
+		"ownership": {
+			"PLAYER": "OBSERVER",
+			"ASSISTANT": "OWNER"
+		}
+	},
+	{
+		"label": "Monsters",
+		"type": "Actor",
+		"name": "clockfinder-monsters",
+		"path": "./packs/clockfinder-monsters",
+		"system": "pf2e",
+		"package": "clockfinder",
+		"banner": "systems/pf2e/assets/compendium-banner/red.webp",
+		"ownership": {
+			"PLAYER": "LIMITED",
+			"ASSISTANT": "OWNER"
+		}
+	}],
+	"relationships": {
+		"systems": [{
+			"id": "pf2e",
+			"type": "system",
+			"manifest": "https://github.com/foundryvtt/pf2e/releases/latest/download/system.json",
+			"compatibility": {
+				"minimum": "4.0.6"
+			}
+		}]
+	}
+}
